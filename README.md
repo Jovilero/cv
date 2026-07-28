@@ -47,11 +47,11 @@ Pipeline that parses broker PDF confirmations into a consolidated Excel workbook
 ## Publications
 
 - **Artificial intelligence applied to 3D cranial models obtained with smartphone photogrammetry: promising results in aiding the diagnosis of head deformations in infants** — 40ª Reunión SENEP 2025, Libro de Comunicaciones (pp. 23), Córdoba (2025)
-- **Craniofacial 3D morphometric analysis with smartphone-based photogrammetry** — Sensors, 24(1), 230 (2024)
+- **Craniofacial 3D morphometric analysis with smartphone-based photogrammetry** — Sensors, 24(1), 230 (2024) — [doi:10.3390/s24010230](https://doi.org/10.3390/s24010230)
 - **Application of smartphone photogrammetry to craniofacial measurements: preliminary results** — 39ª Reunión SENEP 2024, Libro de Comunicaciones (pp. 20), Baeza (2024)
-- **Smartphone photogrammetric assessment for head measurements** — Sensors, 23(21), 9008 (2023)
-- **Smartphone-based photogrammetry for craniofacial 3D modelling: A preliminary test** — 3DBODY.TECH 2023, 14th Int. Conference on 3D Body Scanning, Lugano, Switzerland (2023)
-- **PhotoMeDAS: something better than a tape measure for a head with atypical shape** — 56th European Human Genetics Conference, e-Posters. Eur. J. Human Genetics, 32(Suppl 1), 279 (2023)
+- **Smartphone photogrammetric assessment for head measurements** — Sensors, 23(21), 9008 (2023) — [doi:10.3390/s23219008](https://doi.org/10.3390/s23219008)
+- **Smartphone-based photogrammetry for craniofacial 3D modelling: A preliminary test** — 3DBODY.TECH 2023, 14th Int. Conference on 3D Body Scanning, Lugano, Switzerland (2023) — [link](https://proc.3dbody.tech/abstracts/2023/2315quispeenriquez.html)
+- **PhotoMeDAS: something better than a tape measure for a head with atypical shape** — 56th European Human Genetics Conference, e-Posters. Eur. J. Human Genetics, 32(Suppl 1), 279 (2023) — [doi:10.1038/s41431-023-01479-6](https://doi.org/10.1038/s41431-023-01479-6)
 
 ---
 
