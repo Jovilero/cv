@@ -1,6 +1,5 @@
 # Juan Jose Valero Lanzuela
 
-**Email:** juanjovalero1@hotmail.com  
 **LinkedIn:** https://www.linkedin.com/in/juan-jose-valero-lanzuela-573990221/  
 **GitHub:** https://github.com/Jovilero  
 **Availability:** Available at short notice
